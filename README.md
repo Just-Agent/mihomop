@@ -1,4 +1,4 @@
-# mihomop
+# mihomo-linux-server-guide
 
 让一台 Linux 服务器使用 Mihomo/Clash 上网，并且可以在本地浏览器里切换节点。
 
@@ -13,7 +13,7 @@
 - 有些节点协议比较新，例如 `anytls`，必须用 Mihomo/Clash.Meta 这类 core。
 - 不想把远程控制端口暴露到公网，只想自己本地安全访问。
 
-`mihomop` 的方案是：
+`mihomo-linux-server-guide` 的方案是：
 
 1. 在 Linux 服务器上运行 Mihomo core。
 2. Mihomo 在服务器本机监听代理端口和控制端口。
@@ -99,8 +99,8 @@ sudo apt install -y git curl gzip
 克隆仓库：
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_NAME>/mihomop.git
-cd mihomop
+git clone https://github.com/<YOUR_GITHUB_NAME>/mihomo-linux-server-guide.git
+cd mihomo-linux-server-guide
 ```
 
 如果你是手动上传文件，也可以直接进入这个目录。
@@ -368,8 +368,8 @@ export all_proxy=socks5://127.0.0.1:7891
 服务器上：
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_NAME>/mihomop.git
-cd mihomop
+git clone https://github.com/<YOUR_GITHUB_NAME>/mihomo-linux-server-guide.git
+cd mihomo-linux-server-guide
 bash scripts/install-mihomo-linux-amd64.sh
 cp examples/config.example.yaml config.yaml
 nano config.yaml
