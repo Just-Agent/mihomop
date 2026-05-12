@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-label="MobaXterm local SSH tunnel example">
+  <rect width="920" height="420" fill="#f6f8fa"/>
+  <rect x="24" y="24" width="872" height="372" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="48" y="64" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#24292f">MobaXterm Tunneling Example</text>
+  <text x="48" y="96" font-family="Arial, sans-serif" font-size="16" fill="#57606a">Local port forwarding: open local 39090 and forward it to remote 127.0.0.1:9090</text>
+
+  <rect x="48" y="130" width="824" height="48" fill="#eef2f7" stroke="#d0d7de"/>
+  <text x="72" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">Name</text>
+  <text x="220" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">Type</text>
+  <text x="340" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">Forwarded port</text>
+  <text x="530" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">Destination server</text>
+  <text x="742" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">Remote port</text>
+
+  <rect x="48" y="178" width="824" height="58" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="72" y="212" font-family="Arial, sans-serif" font-size="15" fill="#24292f">mihomo-controller</text>
+  <text x="220" y="212" font-family="Arial, sans-serif" font-size="15" fill="#0969da">Local</text>
+  <text x="340" y="212" font-family="Arial, sans-serif" font-size="15" fill="#24292f">39090</text>
+  <text x="530" y="212" font-family="Arial, sans-serif" font-size="15" fill="#24292f">127.0.0.1</text>
+  <text x="742" y="212" font-family="Arial, sans-serif" font-size="15" fill="#24292f">9090</text>
+
+  <rect x="48" y="262" width="246" height="52" rx="6" fill="#0969da"/>
+  <text x="82" y="294" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">New SSH tunnel</text>
+
+  <rect x="318" y="262" width="246" height="52" rx="6" fill="#2da44e"/>
+  <text x="350" y="294" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Start all tunnels</text>
+
+  <rect x="588" y="262" width="246" height="52" rx="6" fill="#cf222e"/>
+  <text x="622" y="294" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Stop all tunnels</text>
+
+  <text x="48" y="354" font-family="Arial, sans-serif" font-size="15" fill="#57606a">Sanitized diagram. Replace with your own screenshot only after removing IPs, usernames, tokens, and private paths.</text>
+</svg>

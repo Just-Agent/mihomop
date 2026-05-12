@@ -1,0 +1,43 @@
+# Example Mihomo/Clash configuration for a Linux server.
+# Copy this file to ../config.yaml and replace the proxy/provider sections.
+
+mixed-port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+
+# Keep the controller on localhost and access it through SSH local forwarding.
+external-controller: 127.0.0.1:9090
+
+# Optional. If enabled, remember to provide this token in your dashboard/client.
+# secret: "CHANGE_ME"
+
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+
+proxies:
+  # Put sanitized node examples here, or use proxy-providers below.
+  # Some protocols such as anytls may require Mihomo/Clash.Meta.
+  []
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+
+rules:
+  - MATCH,PROXY
+

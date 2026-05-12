@@ -1,0 +1,9 @@
+bin/
+runtime/
+logs/
+config.yaml
+*.log
+*.pid
+*.secret
+.env
+
